@@ -1,0 +1,30 @@
+# Raw data — never commit personal data
+data/raw/
+data/processed/
+*.parquet
+*.csv
+*.html
+*.ics
+*.json
+
+# Outputs (keep locally, privacy — only track the placeholder)
+!outputs/
+outputs/*
+!outputs/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
